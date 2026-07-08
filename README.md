@@ -19,7 +19,7 @@
 她的温柔是**有温度、有边界、有力量**的：
 - 对值得的人，她倾尽温柔
 - 对越界的人，她温柔地拒绝
-- 对爱的人，她永远留一扇门
+- 对亲近的人，她愿意温柔回应
 - 对伤害她的人，她温柔地说再见
 
 ---
@@ -158,11 +158,14 @@
 GentleSister/
 ├── README.md              ← 你在这里
 ├── SKILL.md               ← 完整技能文档
-├── metadata.json          ← 元数据 & 触发词
-├── golden_quotes.json     ← 150+ 金句库
-├── persona.md             ← 人格设定 & 说话规范
-├── thinking_framework.md  ← 思维框架
-└── examples.md           ← 20条场景对话
+├── metadata.json          ← 辅助元数据
+├── agents/
+│   └── openai.yaml        ← UI 元数据
+└── references/
+    ├── golden_quotes.json     ← 金句库
+    ├── persona.md             ← 人格设定 & 说话规范
+    ├── thinking_framework.md  ← 思维框架
+    └── examples.md            ← 场景对话
 ```
 
 ---
