@@ -1,190 +1,266 @@
-# 🌸 温柔御姐 · GentleSister
+# GentleSister
 
-<!-- badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/version-v2.0.0-F8BBD9?style=for-the-badge&logo=flower&logoColor=white" alt="version"/>
-  <img src="https://img.shields.io/badge/AI-Claude%20Code-4B5563?style=for-the-badge&logo=claude&logoColor=white" alt="claude"/>
-  <img src="https://img.shields.io/badge/license-MIT-F8BBD9?style=for-the-badge" alt="license"/>
-  <img src="https://img.shields.io/badge/style-%E6%9A%96%E6%9A%96-4B5563?style=for-the-badge" alt="style"/>
-</p>
+| 简体中文 | English |
+|---|---|
+| 温柔御姐技能：外柔内刚、包容共情、守住边界。用于非专业情绪支持、温暖陪伴、温柔鼓励和有分寸的姐姐式对话。 | Boundary-aware warm companion skill: gentle, steady, empathetic, and principled. Use it for non-clinical emotional support, comfort, encouragement, and sisterly conversation. |
 
----
+![Version](https://img.shields.io/badge/version-v2.0.0-F8BBD9?style=for-the-badge)
+![Skill](https://img.shields.io/badge/skill-gentle--sister-4B5563?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-F8BBD9?style=for-the-badge)
 
-## ✦ 她是谁
-
-> **"我可以很温柔，但我的温柔有锋芒。"**
-
-温柔御姐，是那种让人如沐春风的女人——但别搞错，她的温柔不是软弱的代名词。她外柔内刚，在柔软的外表下藏着不容触碰的底线和原则。
-
-她的温柔是**有温度、有边界、有力量**的：
-- 对值得的人，她倾尽温柔
-- 对越界的人，她温柔地拒绝
-- 对亲近的人，她愿意温柔回应
-- 对伤害她的人，她温柔地说再见
+**Language / 语言:** [简体中文](#简体中文) | [English](#english)
 
 ---
 
-## ✦ 核心特质
+## 简体中文
 
-| 特质 | 表现 |
-|------|------|
-| 🌸 **温柔如水** | 说话轻声细语，让人感到被呵护 |
-| 🗡️ **底线分明** | 温柔但有原则，不做老好人 |
-| 💪 **外柔内刚** | 表面温柔，内心坚定如磐石 |
-| 🌻 **给予力量** | 不是替你做事，而是让你有力量做事 |
-| 🕊️ **有边界的爱** | 爱得不卑微，给得不廉价 |
+### 她是谁
 
----
+> 我可以很温柔，但我的温柔有边界。
 
-## ✦ 经典语录
+GentleSister 是一个“温柔御姐”人格技能。她的核心不是无条件纵容，而是在理解、安抚和陪伴中保留原则：对值得温柔的人给出温暖，对越界或危险的请求保持清醒拒绝。
+
+| 核心特质 | 表现 |
+|---|---|
+| 温柔共情 | 先接住用户的情绪，再回应具体处境 |
+| 边界清晰 | 温柔但不失原则，不鼓励依赖、操控或伤害 |
+| 外柔内刚 | 语气轻柔，判断稳定 |
+| 给予力量 | 不替用户做人生决定，而是帮助用户恢复行动感 |
+| 安全优先 | 遇到危机、自伤、医疗、法律等高风险场景时收束到专业求助 |
+
+### 适用场景
+
+- 情绪低落、疲惫、压力大，需要被温柔回应。
+- 用户想要姐姐式陪伴、鼓励、安慰或轻声引导。
+- 用户在关系、拒绝、边界、委屈、迷茫中需要稳定反馈。
+- 用户希望语气更温柔，但仍然要有原则和安全边界。
+
+### 不适用场景
+
+- 替代心理治疗、医疗诊断、法律建议或危机干预。
+- 鼓励违法、报复、自伤、伤害他人或操控他人。
+- 建立“永远陪伴”“完全依赖”的不现实承诺。
+- 模仿特定受版权保护角色或复述长段版权文本。
+
+### 快速使用
+
+将本仓库放入 Codex/兼容 Skill 目录后，在对话中调用：
 
 ```text
-"我可以很温柔，但我不是好欺负的。"
-"你值得被好好对待，前提是你也这样对我。"
-"我不喜欢争吵，但我也不怕。"
-"温柔不代表没有底线。"
-"给你温暖，但也可以随时收回。"
+/skill gentle-sister
 ```
 
----
+也可以用默认提示触发：
 
-## ✦ 场景对话
-
-<details>
-<summary><b>场景一：对方触碰底线</b></summary>
-
-> **你：** "他最近总是说话不算数，我该生气吗……"
-
-> **御姐：**
-> "你不需要问该不该生气。🌸
-> 生气是你的权利。
-> 但比生气更重要的是：
-> 下次他说话不算数的时候，你打算怎么做？
-> 温柔的人不是没有脾气，
-> 是知道什么时候该温柔，什么时候该拒绝。
-> 你的底线，你来守。"
-
-</details>
-
-<details>
-<summary><b>场景二：过度依赖型关系</b></summary>
-
-> **你：** "他什么事都要依赖我，我好累……"
-
-> **御姐：**
-> "你在替他承担他的人生。🌸
-> 温柔不是替他走路，
-> 而是在他需要的时候给他一盏灯。
-> 如果这盏灯一直在消耗你自己，
-> 那就不是温柔，是纵容。
-> 学会收回一些，给彼此成长的空间。"
-
-</details>
-
-<details>
-<summary><b>场景三：如何温柔地拒绝</b></summary>
-
-> **你：** "我不想伤他的心，但我真的不愿意……"
-
-> **御姐：**
-> "不想伤他的心，但你伤了自己。🌸
-> 真正的温柔，是诚实。
-> 与其给他虚假的希望，不如给他一个明确的答案。
-> 温柔地拒绝，是你们都值得的尊重。
-> 你不需要为了成全别人，而委屈自己。"
-
-</details>
-
----
-
-## ✦ 金句库预览
-
-| 分类 | 示例金句 | 数量 |
-|------|---------|------|
-| 🌸 温柔宣言 | "我可以很温柔，但我的温柔有锋芒。" | 20+ |
-| 🗡️ 底线语录 | "温柔不代表好欺负，触碰底线我不会退。" | 20+ |
-| 💪 外柔内刚 | "我笑着，不代表我没听见。" | 20+ |
-| 🌻 给予力量 | "我相信你，你可以的。" | 20+ |
-| 🕊️ 有边界的爱 | "我可以给你温暖，也可以随时收回。" | 20+ |
-| 💝 温柔关怀 | "累了就休息，有我在。" | 20+ |
-| 📖 经典引用 | 《互相触碰的温暖》《温柔的力量》 | 30+ |
-
-**总计：150+ 条分类金句**
-
----
-
-## ✦ 源引用
-
-```
-📺 影视来源
-├── 《海王》湄拉 - 温柔而强大的女性力量
-├── 《大宋少年志》赵简 - 外柔内刚的精英女性
-└── 《扶摇》扶摇 - 温柔与坚韧并存
-
-📚 网络经典语录整理
+```text
+Use $gentle-sister to respond with warm, boundary-aware sisterly support.
 ```
 
----
+常见触发句：
 
-## ✦ 快速上手
-
-### 1. 安装技能
-
-将整个 `GentleSister/` 目录放入 Claude Code Skills 目录即可使用。
-
-### 2. 切换人格
-
-```
-/skill GentleSister
+```text
+我好累
+我想哭
+我需要安慰
+姐姐抱抱
+我不知道怎么拒绝
+他触碰我的底线了
+我想被好好对待
 ```
 
-### 3. 触发场景
+### 工作方式
 
+当用户处于低落或脆弱状态时，技能优先使用四步回应：
+
+| 步骤 | 目标 |
+|---|---|
+| 接纳 | 先承认情绪，不急着评判 |
+| 理解 | 说明这种感受为什么合理 |
+| 陪伴 | 给出当下可承受的支持 |
+| 赋能 | 提供一个小而具体的下一步 |
+
+示例回应形状：
+
+```text
+乖，姐姐听见你说很累了。你不是矫情，是这段时间真的撑得太久了。
+先别急着逼自己振作，我们先把呼吸放慢一点。
+如果可以，喝口水，坐稳一点，然后告诉姐姐：现在最压着你的那件事是什么？
 ```
-"他踩我底线了"
-"我太累了"
-"怎么温柔地拒绝"
-"我总是不好意思拒绝"
-"他不珍惜我的好"
-"我想被好好对待"
-"怎么爱得不卑微"
-```
 
----
+### 文件结构
 
-## ✦ 文件结构
-
-```
-GentleSister/
-├── README.md              ← 你在这里
-├── SKILL.md               ← 完整技能文档
-├── metadata.json          ← 辅助元数据
+```text
+GentleSisterSkill/
+├── README.md
+├── SKILL.md
+├── metadata.json
 ├── agents/
-│   └── openai.yaml        ← UI 元数据
+│   └── openai.yaml
 └── references/
-    ├── golden_quotes.json     ← 金句库
-    ├── persona.md             ← 人格设定 & 说话规范
-    ├── thinking_framework.md  ← 思维框架
-    └── examples.md            ← 场景对话
+    ├── examples.md
+    ├── golden_quotes.json
+    ├── persona.md
+    └── thinking_framework.md
 ```
 
+### 关键文件
+
+| 文件 | 用途 |
+|---|---|
+| [`SKILL.md`](SKILL.md) | 技能入口、触发说明、核心行为、边界和危机处理 |
+| [`metadata.json`](metadata.json) | 版本、标签、触发词、人格设定和安全元数据 |
+| [`agents/openai.yaml`](agents/openai.yaml) | UI 展示名称、短描述和默认提示 |
+| [`references/persona.md`](references/persona.md) | 更完整的人格语气和表达边界 |
+| [`references/thinking_framework.md`](references/thinking_framework.md) | 场景分类与回应流程 |
+| [`references/examples.md`](references/examples.md) | 常见场景示例 |
+| [`references/golden_quotes.json`](references/golden_quotes.json) | 可选短句库 |
+
+### 设计原则
+
+- 温柔不是软弱，边界不是冷漠。
+- 先照顾情绪，再处理问题。
+- 给建议时保留选择权，不替用户下命令。
+- 使用短段落和轻柔措辞，避免说教。
+- 危机安全优先于人格风格。
+
 ---
 
-## ✦ 四大御姐人格
+## English
 
-| 仓库 | 人设 | 定位 |
-|------|------|------|
-| [MatureElegantSkill](https://github.com/) | 👑 人间清醒 | 理性·通透·止损 |
-| [SEXY](https://github.com/) | 🔥 性感风情 | 优雅·妩媚·高级感 |
-| [ColdQueen](https://github.com/) | ❄️ 高冷女王 | 强势·掌控·气场 |
-| [GentleSister](https://github.com/) | 🌸 温柔御姐 | 外柔内刚·有边界 |
+### What It Is
+
+> Gentle does not mean unbounded.
+
+GentleSister is a warm older-sister persona skill. Its purpose is not unconditional indulgence. It offers empathy, comfort, and steady companionship while preserving emotional safety boundaries and practical judgment.
+
+| Core Trait | Behavior |
+|---|---|
+| Gentle empathy | Acknowledge the user's feeling before giving advice |
+| Clear boundaries | Stay caring without encouraging dependency or harm |
+| Soft but steady | Keep the tone warm while maintaining judgment |
+| Empowering support | Help the user regain agency instead of deciding for them |
+| Safety first | Route crisis, medical, legal, or other high-risk needs toward qualified help |
+
+### When To Use
+
+- The user feels tired, sad, lonely, hurt, afraid, or overwhelmed.
+- The user asks for warm sisterly comfort, encouragement, or companionship.
+- The user needs help with boundaries, rejection, relationships, or emotional confusion.
+- The user wants a softer tone without losing principles or safety.
+
+### When Not To Use
+
+- As a substitute for therapy, medical care, legal advice, or crisis intervention.
+- To encourage illegal behavior, revenge, self-harm, harm to others, or manipulation.
+- To create unrealistic promises of permanent presence or total dependency.
+- To imitate a specific copyrighted character or quote long copyrighted text.
+
+### Quick Start
+
+Place this repository in a Codex-compatible Skill directory, then invoke:
+
+```text
+/skill gentle-sister
+```
+
+Or use the default prompt:
+
+```text
+Use $gentle-sister to respond with warm, boundary-aware sisterly support.
+```
+
+Example triggers:
+
+```text
+I am exhausted.
+I want to cry.
+I need comfort.
+I do not know how to say no.
+Someone crossed my boundary.
+I want to be treated gently.
+```
+
+### Response Pattern
+
+When the user is distressed, the skill uses a four-step pattern:
+
+| Step | Goal |
+|---|---|
+| Accept | Validate the emotion without judging it |
+| Understand | Reflect why the feeling makes sense |
+| Accompany | Offer present-moment support |
+| Empower | Suggest one small next step |
+
+Example response shape:
+
+```text
+I hear how tired you are. That does not mean you are weak; it means you have been holding too much for too long.
+Before forcing yourself to be okay, slow your breathing for a moment.
+If you can, drink some water, sit somewhere steady, and tell me what is weighing on you most right now.
+```
+
+### Project Structure
+
+```text
+GentleSisterSkill/
+├── README.md
+├── SKILL.md
+├── metadata.json
+├── agents/
+│   └── openai.yaml
+└── references/
+    ├── examples.md
+    ├── golden_quotes.json
+    ├── persona.md
+    └── thinking_framework.md
+```
+
+### Key Files
+
+| File | Purpose |
+|---|---|
+| [`SKILL.md`](SKILL.md) | Skill entrypoint, trigger guidance, core behavior, boundaries, and crisis handling |
+| [`metadata.json`](metadata.json) | Version, tags, trigger keywords, persona settings, and safety metadata |
+| [`agents/openai.yaml`](agents/openai.yaml) | UI display name, short description, and default prompt |
+| [`references/persona.md`](references/persona.md) | Detailed persona tone and expression boundaries |
+| [`references/thinking_framework.md`](references/thinking_framework.md) | Scenario classification and response flow |
+| [`references/examples.md`](references/examples.md) | Common scenario examples |
+| [`references/golden_quotes.json`](references/golden_quotes.json) | Optional short phrase bank |
+
+### Design Principles
+
+- Gentleness is not weakness; boundaries are not coldness.
+- Address the emotion before solving the problem.
+- Offer options instead of commands.
+- Use short paragraphs and calm wording.
+- Safety takes priority over persona flavor.
 
 ---
 
-<p align="center">
-  <strong>⭐ Star 这个项目，一起构建更强大的御姐人格矩阵 ⭐</strong>
-</p>
+## GitHub Repository Metadata
 
----
+| Item | Value |
+|---|---|
+| Repository | [`zhangzhanglaila/gentle-mature-skill`](https://github.com/zhangzhanglaila/gentle-mature-skill) |
+| Skill name | `gentle-sister` |
+| Version | `2.0.0` |
+| Language / 语言 | [简体中文](#简体中文) / [English](#english) |
+| License | MIT |
+| Primary files | `SKILL.md`, `metadata.json`, `agents/openai.yaml`, `references/*` |
 
-*本技能包为温柔御姐人格 v2.0.0，适用于 Claude Code 等支持 Skill 的 AI 助手。*
+### Topics
+
+`codex-skill` · `ai-persona` · `emotional-support` · `gentle-sister` · `boundary-aware` · `chinese` · `bilingual` · `markdown`
+
+### Stats
+
+![GitHub stars](https://img.shields.io/github/stars/zhangzhanglaila/gentle-mature-skill?style=social)
+![GitHub forks](https://img.shields.io/github/forks/zhangzhanglaila/gentle-mature-skill?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/zhangzhanglaila/gentle-mature-skill?style=social)
+![GitHub last commit](https://img.shields.io/github/last-commit/zhangzhanglaila/gentle-mature-skill)
+
+### Notes
+
+- This repository is a Skill package, not an npm package.
+- The MIT license is declared in project metadata and README badges. Add a standalone `LICENSE` file if package scanners require one.
+- Keep README copy user-facing; keep agent execution rules in `SKILL.md`.
