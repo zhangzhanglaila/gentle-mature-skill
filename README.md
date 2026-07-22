@@ -1,4 +1,4 @@
-# GentleSister
+# 🌸 温柔御姐 · GentleSister
 
 | 简体中文 | English |
 |---|---|
